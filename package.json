@@ -1,0 +1,16 @@
+{
+  "name": "ardo-cars-cms",
+  "version": "1.0.0",
+  "description": "Car Marketplace Platform with Local & Exclusive Import Cars Marketplaces",
+  "main": "server/server.js",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../frontend && npm install",
+    "server": "cd server && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run frontend\"",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
